@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marksheet</title>
+</head>
+
+<body>
+
+    <script>
+        var english = +prompt("Enter your English marks");
+        var math = +prompt("Enter your Math marks");
+        var computer = +prompt("Enter your Computer marks");
+        var physics = +prompt("Enter your Physics marks");
+        var socialStudy = +prompt("Enter your SocialStudy marks");
+        var obtainedMarks = english + math + computer + physics + socialStudy;
+        var totalMarks = 500;
+        var percentage = obtainedMarks / 500 * 100;
+        if (percentage >= 89) {
+            alert("You have granted A+ Grade!")
+        } else if (percentage >= 79 && percentage < 89) {
+            alert("You have granted A Grade!")
+        } else if (percentage >= 69 && percentage > 69) {
+            alert("You have granted B Grade!")
+        } else if (percentage >= 59 && percentage > 69) {
+            alert("You have granted C Grade!")
+        } else if (percentage >= 49 && percentage < 59) {
+            alert("You have granted D Grade!")
+        } else {
+            alert("You are fail!")
+        }
+    </script>
+</body>
+
+</html>
